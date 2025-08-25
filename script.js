@@ -1,14 +1,17 @@
 'use strict';
 
 const RANDOM_NUMBER = Math.floor(Math.random() * 20) + 1;
-let isWinner = JSON.parse(localStorage.getItem('isWinner'));
-let latestNumber = JSON.parse(localStorage.getItem('latestNumber'));
 
 const checkButton = document.querySelector('.check');
 const inputElement = document.querySelector('.guess');
 const messageElement = document.querySelector('.message');
 const body = document.querySelector('body');
 const againButton = document.querySelector('.again');
+const scoreElement = document.querySelector('.score');
+
+let isWinner = JSON.parse(localStorage.getItem('isWinner'));
+let latestNumber = JSON.parse(localStorage.getItem('latestNumber'));
+let score = Number(scoreElement.innerText);
 
 console.log(RANDOM_NUMBER);
 
@@ -19,6 +22,7 @@ if (isWinner === true) {
 }
 
 function handleCheckButton() {
+  handleScore();
   const inputNumber = Number(inputElement.value);
 
   if (inputElement.value === '') {
@@ -45,6 +49,7 @@ function handleWinning() {
   isWinner = true;
   localStorage.setItem('isWinner', JSON.stringify(isWinner));
   inputElement.value = latestNumber;
+  scoreElement.innerText = JSON.parse(localStorage.getItem('score'));
 }
 
 function handleLosing() {
@@ -52,11 +57,25 @@ function handleLosing() {
   latestNumber = '';
   localStorage.setItem('latestNumber', JSON.stringify(latestNumber));
   inputElement.value = '';
+  messageElement.textContent = 'Start guessing... ';
+}
+
+function handleScore() {
+  if (!isWinner && inputElement.value.trim() !== '') {
+    score--;
+    scoreElement.innerText = score;
+    localStorage.setItem('score', JSON.stringify(score));
+  } else {
+    scoreElement.innerText = '20';
+  }
 }
 
 checkButton.addEventListener('click', handleCheckButton);
 againButton.addEventListener('click', () => {
   isWinner = false;
   localStorage.setItem('isWinner', JSON.stringify(isWinner));
+  score = '';
+  localStorage.setItem('score', score);
+  scoreElement.innerText = 20;
   handleLosing();
 });
