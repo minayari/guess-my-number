@@ -82,13 +82,19 @@ function handleScore() {
   }
 }
 
-checkButton.addEventListener('click', handleCheckButton);
-againButton.addEventListener('click', () => {
+function handleAgian() {
   isWinner = false;
   localStorage.setItem('isWinner', JSON.stringify(isWinner));
   score = '';
   localStorage.setItem('score', score);
   scoreElement.innerText = 20;
   location.reload();
+}
+
+
+
+checkButton.addEventListener('click', handleCheckButton);
+againButton.addEventListener('click', () => {
+  handleAgian();
   handleLosing();
 });
