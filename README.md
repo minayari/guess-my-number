@@ -1,49 +1,53 @@
 # 🎯 Guess Number
 
-یک پروژه کوچک و سرگرم‌کننده برای تمرین جاوااسکریپت:  
-بازی حدس زدن عددی بین ۱ تا ۲۰.
+A simple project to practice JavaScript:  
+A number guessing game between 1 and 20.
 
 ---
 
-## 🚀 درباره پروژه
-این پروژه با JavaScript ساده (بدون استفاده از فریم‌ورک‌هایی مثل React و …) نوشته شده است.  
-ایده و الهام این بازی از کورس JavaScript اثر [Jonas Schmedtmann](https://www.udemy.com/course/the-complete-javascript-course/) گرفته شده، اما پیاده‌سازی و کدنویسی آن به صورت مستقل انجام شده است.  
+## 🚀 About the Project
+
+This project is built with HTML, CSS, and vanilla JavaScript.  
+The idea is inspired by the JavaScript course by [Jonas Schmedtmann](https://www.udemy.com/course/the-complete-javascript-course/), but the coding and implementation have been done independently.
 
 ---
 
-## ✨ ویژگی‌ها
-- دریافت عدد ورودی بین ۱ تا ۲۰ و نمایش پیام خطا در صورت نامعتبر بودن ورودی  
-- تولید عدد تصادفی بین ۱ تا ۲۰ در هر دور بازی  
-- بررسی ورودی کاربر با کلیک روی دکمه Check:
-  - نمایش پیام Too Low در صورت کوچک بودن عدد  
-  - نمایش پیام Too High در صورت بزرگ بودن عدد  
-  - نمایش پیام Success 🎉 و تغییر استایل در صورت درست بودن حدس  
-- سیستم امتیازدهی:  
-  - بازی با امتیاز ۲۰ شروع می‌شود و با هر بار تلاش ۱ امتیاز کم می‌شود  
-  - در صورت رسیدن به صفر، پیام Out of Score نمایش داده می‌شود  
-- نگهداری بیشترین امتیاز کسب‌شده در بخش High Score  
-- دکمه Again برای شروع مجدد بازی در هر زمان  
+## ✨ Rules & Features
+
+- The player tries to guess a randomly generated number between 1 and 20.
+- Entered numbers outside the range or invalid inputs show an error message.
+- On clicking Check:
+  - If the guess is too low, the message Too Low is displayed.
+  - If the guess is too high, the message Too High is displayed.
+  - If the guess is correct, the message Success 🎉 is displayed and the UI style changes.
+- The game has a score starting at 20 that decreases with each guess.
+- The High Score keeps track of the highest score across rounds.
+- Click Again to restart the game at any time.
 
 ---
 
-## 📂 ساختار پروژه
-- index.html – فایل اصلی HTML  
-- style.css – استایل‌دهی پروژه  
-- script.js – منطق بازی (JavaScript)
+## 📂 Project Structure
+
+- index.html – Main HTML structure
+- style.css – Styling and layout
+- script.js – Game logic and rules
 
 ---
 
-## ⚡️ نحوه اجرا
-۱. ریپازیتوری را کلون کنید یا فایل‌ها را دانلود کنید  
-۲. فایل index.html را در مرورگر خود باز کنید  
-۳. بازی شروع می‌شود 🎉
+## ⚡️ How to Run
+
+1. Clone the repository or download the files
+2. Open index.html in your browser
+3. Start guessing the number 🎯
 
 ---
 
-## 📖 منبع
+## 📖 Reference
+
 - [The Complete JavaScript Course - Jonas Schmedtmann](https://www.udemy.com/course/the-complete-javascript-course/)
 
 ---
 
-## 📝 مجوز
-این پروژه آزاد است و می‌توانید از آن برای یادگیری و تمرین شخصی استفاده کنید.
+## 📝 License
+
+This project is free to use for personal learning and practice.
